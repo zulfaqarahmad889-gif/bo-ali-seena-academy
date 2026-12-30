@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bo Ali Seena English Language Academy</title>
+<style>
+body{margin:0;font-family:Arial;background:#f4f7fb;color:#222}
+header{background:#073b35;color:white;text-align:center;padding:35px 15px}
+header h1{font-size:27px}
+nav{background:#075e54;padding:15px;text-align:center}
+nav a{color:white;margin:10px;text-decoration:none}
+section{padding:25px;text-align:center}
+.card{background:white;padding:22px;margin:15px auto;
+max-width:500px;border-radius:12px;box-shadow:0 2px 8px #ccc}
+button{background:#087e68;color:white;padding:12px 22px;
+border:0;border-radius:7px}
+footer{background:#073b35;color:white;text-align:center;padding:20px}
+</style>
+</head>
+<body>
+<header>
+<h1>BO ALI SEENA</h1>
+<h2>ENGLISH LANGUAGE ACADEMY</h2>
+<p>Learn English | Build Confidence | Shape Your Future</p>
+</header>
+<nav>
+<a href="#home">Home</a>
+<a href="#courses">Courses</a>
+<a href="#lessons">Lessons</a>
+<a href="#contact">Contact</a>
+</nav>
+<section id="home">
+<h2>Welcome to Our Academy!</h2>
+<p>Learn English through English, Urdu and Pashto.</p>
+<p>Improve your speaking, grammar, vocabulary and communication skills.</p>
+</section>
+<section id="courses">
+<h2>Our Courses</h2>
+<div class="card">Beginner English Course</div>
+<div class="card">Spoken English Course</div>
+<div class="card">English Grammar Course</div>
+<div class="card">Advanced English Course</div>
+</section>
+<section id="lessons">
+<h2>Video Lessons</h2>
+<p>Our recorded lessons will be available here.</p>
+</section>
+<section id="contact">
+<h2>Contact Us</h2>
+<p>Phone: 0335 6498298</p>
+<p>JazzCash: 03209649482</p>
+<a href="https://wa.me/923356498298">
+<button>Contact on WhatsApp</button>
+</a>
+</section>
+<footer>
+<p>© 2026 Bo Ali Seena English Language Academy</p>
+</footer>
+</body>
+</html>
